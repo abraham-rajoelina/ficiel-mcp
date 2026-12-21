@@ -2,6 +2,8 @@
 
 [English version](README.en.md)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-abraham-rajoelina-ficiel-mcp-4b22b23e/badge.svg)](https://www.tensorblock.co/mcp/servers/github-abraham-rajoelina-ficiel-mcp-4b22b23e)
+
 [![Ficiel Mcp on AI Agents Listing](https://aiagentslisting.com/ficiel-mcp/badge.svg?claim=914da796b3d911f8a4a20997b419745b)](https://aiagentslisting.com/mcp/ficiel-mcp)
 
 Ficiel est l'inbox IA des créateurs et entrepreneurs qui vendent en DM. Elle ressort les anciennes conversations Instagram, WhatsApp et LinkedIn à relancer, prépare le message, et rien ne part sans validation humaine.

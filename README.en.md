@@ -1,5 +1,7 @@
 # Ficiel MCP: connect Claude to your Instagram, WhatsApp and LinkedIn DMs
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-abraham-rajoelina-ficiel-mcp-4b22b23e/badge.svg)](https://www.tensorblock.co/mcp/servers/github-abraham-rajoelina-ficiel-mcp-4b22b23e)
+
 [Version française](README.md)
 
 Ficiel is the AI inbox for creators and entrepreneurs who sell in DMs. It surfaces old Instagram, WhatsApp and LinkedIn conversations worth following up, drafts the message, and nothing is sent without human approval.
