@@ -8,7 +8,7 @@ Ficiel is a hosted remote MCP server. There is nothing to clone, build or run lo
 
 ## Requirements
 
-The user needs a Ficiel account (https://app.ficiel.io) with at least one Instagram, WhatsApp or LinkedIn channel connected.
+The user needs a Ficiel account (https://app.ficiel.io) with an active trial or subscription, and at least one Instagram, WhatsApp, LinkedIn or Messenger channel connected. No account yet? Follow https://ficiel.io/en/AGENTS.md to prepare the sign-up: the person creates the account and pays themselves.
 
 ## Option 1: OAuth (preferred when the client supports it)
 
@@ -34,4 +34,4 @@ Never write the key into a file that is committed to a repository.
 
 ## Check
 
-List the tools: names start with `ficiel_` (207 tools, full list in TOOLS.md). Nothing is sent to a contact without the user's approval; every send must name its recipient.
+List the tools: names start with `ficiel_` (207 tools, full list in TOOLS.md). Show the message and the recipient and get the user's approval before any send; every send must name its recipient.

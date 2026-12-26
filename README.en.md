@@ -1,10 +1,12 @@
-# Ficiel MCP: connect Claude to your Instagram, WhatsApp and LinkedIn DMs
+# Ficiel MCP: connect Claude or ChatGPT to your Instagram, WhatsApp, LinkedIn and Messenger DMs
 
 [Version française](README.md)
 
-Ficiel is the AI inbox for creators and entrepreneurs who sell in DMs. It surfaces old Instagram, WhatsApp and LinkedIn conversations worth following up, drafts the message, and nothing is sent without human approval.
+Ficiel is the inbox for creators and entrepreneurs who sell in DMs, and for their AI agents. It brings Instagram, WhatsApp, LinkedIn and Messenger conversations together. Kord, its AI setter, finds old conversations and follows up until the call is booked, on its own or after your approval, your choice.
 
-This repository documents Ficiel's MCP (Model Context Protocol) server: the endpoint that lets Claude, Cursor or any MCP client read your conversations, find a contact, spot dormant leads and draft a follow-up, with your permission. It contains documentation only. The server is a service hosted by Ficiel and its code is not published here.
+This repository documents Ficiel's MCP (Model Context Protocol) server: the endpoint that lets Claude, ChatGPT, Cursor or any MCP client read your conversations, find a contact, spot dormant leads, draft and send a follow-up, with your permission. It contains documentation only. The server is a service hosted by Ficiel and its code is not published here.
+
+**Are you an AI agent?** Read https://ficiel.io/en/AGENTS.md: use Ficiel for a person who has an account, or prepare the sign-up of a person who does not.
 
 - Server URL: `https://bridge.ficiel.io/mcp` (Streamable HTTP)
 - Tools: 207 as of December 26, 2026: anything that can be done in the Ficiel app can be done from the assistant, with the All-in subscription (the two tracked link tools are opened account by account for now); 71 display an interactive screen, plus 12 ready-made requests (prompts) in your assistant's menu; no voice message is ever generated, a voice message sent is always one you recorded (stats, funnel, cash, leads to follow up, drafted follow-up, prospect card, analysis…), full list in [TOOLS.md](TOOLS.md) (titles and descriptions in French, as sent by the server)
@@ -13,7 +15,7 @@ This repository documents Ficiel's MCP (Model Context Protocol) server: the endp
 - Cash (`ficiel_get_cash`) is restricted to the organization owner; every tool tells your assistant whether it reads, writes, or sends, deletes or overwrites something
 - Text is never cut: messages, voice notes, notes and agent instructions come back in full; long answers are paginated (`next_cursor`)
 - Media are readable: an image carries its description and visible text, a document its text, a video its duration and spoken words; `ficiel_get_media` returns the image or document itself
-- Channels: Instagram, WhatsApp, LinkedIn
+- Channels: Instagram, WhatsApp, LinkedIn, Messenger
 - Official page: https://ficiel.io/mcp/
 - Official MCP registry: `io.ficiel/ficiel`
 
@@ -63,19 +65,24 @@ Ficiel is an official ChatGPT plugin, approved by OpenAI (published on 2026-11-0
 - "Draft a follow-up for the five prospects who asked my price in September, I will approve them in Ficiel."
 - "Show me my calls to rate."
 - "What is waiting in my send queue? Pull the message for `@name`."
-- "Pause Kord Intégral until tomorrow 8 am."
+- "Pause Kord until tomorrow 8 am."
 - "Add time off from December 24 to 28."
 - "Turn off the Monday report."
 
-## Nothing is sent without a human
+## Who sends, and when
 
-Ficiel is AI setting with human approval: Kord does a setter's work, and you approve every send. An assistant can read almost everything and do almost nothing on its own. See [HUMAIN.md](HUMAIN.md) (in French): read-only keys by default, a named recipient required on every send and checked against the real contact, the same safeguards as the app. Two Intégral features are exceptions, by your own choice: Kord Intégral, which can reply and follow up on its own and turns off in one click, and first contact, which writes first on WhatsApp and LinkedIn at a pace that protects the account.
+- **Your assistant** shows the message and the recipient, and waits for your approval before sending. Every send names its recipient, checked against the real contact: if they do not match, nothing is sent.
+- **Kord** follows the mode you choose in Ficiel: it sends on its own, or nothing goes out without your approval. Change the mode or pause it whenever you want.
+
+The rules are detailed in [HUMAIN.md](HUMAIN.md) (in French).
 
 ## Access
 
-The server is open to subscribed organizations (from €117/month, money back within 10 days: https://ficiel.io). Without a subscription, while paused, or if a subscription is unpaid or expired, every tool returns a refusal with the link to reactivate access.
+One plan, All-in: €197 per month with no commitment, or €1,970 per year, with a 7-day trial (card required to start it). Details and limits: https://ficiel.io/pricing.md (in French) or https://ficiel.io/en/pricing/
 
-What the assistant can do depends on the plan. **Essentiel**: all the day-to-day work, meaning reading, searching, preparing, sending and scheduling follow-ups, organizing contacts (tags, stages, notes, one at a time or in bulk), rating calls, managing the send queue and account settings. **Intégral**: on top of that, setting up Kord and Kord Intégral, creating and configuring automations, turning on a campaign, first contact, booking in the calendar and the offer amount. Reading those settings, pausing or turning off whatever runs on its own stay open to everyone. The assistant does not connect a channel or a calendar, does not touch the subscription or its own access keys, and never deletes anything permanently: details at the top of [TOOLS.md](TOOLS.md). A reserved tool returns a refusal that says what the current plan already allows and links to change plans.
+The tools are open during the trial and with an active subscription, except the two tracked link tools, opened account by account for now. Without active access, every tool returns a refusal that says what to do.
+
+The assistant does not connect a channel or a calendar, does not touch the subscription or its own access keys, and never permanently deletes a lead or a conversation: details at the top of [TOOLS.md](TOOLS.md).
 
 ## Contact
 

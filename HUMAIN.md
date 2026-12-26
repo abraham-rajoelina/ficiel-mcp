@@ -1,6 +1,6 @@
-# Rien ne part sans un humain
+# Qui envoie, et quand
 
-Kord est l'agent IA de Ficiel : il relit les conversations, retrouve les prospects qui dormaient, prépare les relances avec la vraie voix de l'utilisateur, et c'est toujours l'humain qui valide l'envoi. Le serveur MCP applique la même logique à l'assistant que vous y branchez : il ne peut écrire que si un humain lui en a donné le droit, et à qui il a nommé.
+Deux acteurs peuvent écrire à vos contacts : l'assistant que vous branchez par MCP, et Kord, le setter IA de Ficiel. L'assistant ne peut écrire que si vous lui en avez donné le droit, et seulement à la personne qu'il a nommée. Kord envoie seul ou après votre validation, selon le mode que vous avez choisi.
 
 ## Deux portées, choisies par vous
 
@@ -12,11 +12,11 @@ Les outils qui écrivent à quelqu'un (`ficiel_send_message`, `ficiel_send_media
 
 ## Écrire le premier : une fonction à part, encadrée
 
-Par défaut, l'assistant écrit dans des conversations qui existent déjà. Écrire le premier à quelqu'un passe par deux portes seulement, chacune avec ses limites : le premier contact (`ficiel_start_conversation`, `ficiel_import_first_contacts`), réservé à la formule Intégral, sur WhatsApp et LinkedIn, jamais sur Instagram, à un rythme plafonné qui protège le compte, et lancé par liste en deux temps avec confirmation ; et l'écriture en privé à un membre de l'un de vos groupes WhatsApp (`ficiel_message_group_member`), avec les limites de « Nouvelle conversation » de l'application. Le destinataire est nommé et vérifié dans les deux cas.
+Par défaut, l'assistant écrit dans des conversations qui existent déjà. Écrire le premier à quelqu'un passe par deux portes seulement, chacune avec ses limites : le premier contact (`ficiel_start_conversation`, `ficiel_import_first_contacts`), sur WhatsApp et LinkedIn, jamais sur Instagram, à un rythme plafonné qui protège le compte, et lancé par liste en deux temps avec confirmation ; et l'écriture en privé à un membre de l'un de vos groupes WhatsApp (`ficiel_message_group_member`), avec les limites de « Nouvelle conversation » de l'application. Le destinataire est nommé et vérifié dans les deux cas.
 
-## Kord Intégral : l'exception que vous choisissez
+## Kord : deux modes au choix
 
-En formule Intégral, Kord Intégral peut répondre et relancer seul, selon votre trame et vos règles, sous les plafonds du compte. L'assistant peut lire ses réglages, son journal et ses règles, le mettre en pause ou l'éteindre à toute formule ; l'allumer et le régler demande la formule Intégral. Un message qu'il a mis en attente se voit et se retire avant son départ (`ficiel_list_queued_sends`, `ficiel_cancel_queued_send`).
+Kord peut répondre et relancer seul, selon votre trame et vos règles, sous les plafonds du compte. Il peut aussi préparer chaque message et attendre votre validation. L'assistant peut lire ses réglages, son journal et ses règles, le régler, le mettre en pause ou l'éteindre. Un message que Kord a mis en attente se voit et se retire avant son départ (`ficiel_list_queued_sends`, `ficiel_cancel_queued_send`).
 
 ## Les mêmes garde-fous que l'application
 

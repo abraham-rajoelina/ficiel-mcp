@@ -21,3 +21,7 @@ Il prépare une carte de relance (`ficiel_prepare_followup`), sans rien envoyer 
 ## « Combien de conversations ont repris cette semaine, par canal ? »
 
 Il lit les statistiques par canal (`ficiel_get_stats_by_channel`) et compare avec la semaine précédente (`ficiel_compare_periods`).
+
+## « Inscris-moi à Ficiel. »
+
+Pour une personne qui n'a pas de compte, l'assistant suit https://ficiel.io/AGENTS.md : il donne le prix, pose les questions, puis rend un lien où les réponses sont déjà remplies. La personne crée son compte, relit et paie elle-même.

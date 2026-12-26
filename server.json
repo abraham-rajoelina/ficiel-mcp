@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.ficiel/ficiel",
   "title": "Ficiel MCP",
-  "description": "Read and search your Instagram, WhatsApp and LinkedIn DMs and prepare follow-ups you approve.",
-  "version": "1.7.0",
+  "description": "Read and search your Instagram, WhatsApp, LinkedIn and Messenger DMs and send follow-ups.",
+  "version": "1.7.1",
   "websiteUrl": "https://ficiel.io/mcp",
   "icons": [
     {
